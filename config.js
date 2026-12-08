@@ -10,7 +10,7 @@ const CONFIG = {
     { id: "2651017", name:"영화 OST·테마곡 아카이브"},
     { id: "03hyunseok04-crypto", name:"일석이조"},
     { id: "ktw6678", name:"스파이더맨 시네마 보드"}
-    
+    { id: "juntaebang882", name:"전국 식당 지도"}
     // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
     // { id: "kim123", name: "원작 소설 찾기" },
   ]
