@@ -43,7 +43,7 @@
 | 2651017 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
 | 03hyunseok04-crypto | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
 | ktw6678 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
-| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| juntaebang882 | [(PR URL)](https://kimss07.github.io/web-final/pages/juntaebang882/index.html) |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -54,7 +54,7 @@
 | 2651017 | 영화 OST-테마곡 아카이브 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
 | 03hyunseok04-crypto | 일석이조 | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
 | ktw6678 | 스파이더맨 시네마 보드 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
-| 030-4aud |  | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| juntaebang882 | 전국 식당 지도 | [(PR URL)](https://kimss07.github.io/web-final/pages/juntaebang882/index.html) |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
